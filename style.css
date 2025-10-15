@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+main nav {
+  height: 80px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: darkcyan;
+}
+main nav .logo {
+  width: clamp(150px, 20vw, 200px);
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+main nav .logo img {
+  height: 40px;
+  width: 40px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 50%;
+}
+main nav .logo h3 {
+  margin-left: 10px;
+}
+main nav .bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(20px, 2vw, 25px);
+}
+main nav .bar ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2vw;
+}
+main nav .bar ul li {
+  list-style: none;
+  transition: all 0.3s ease-in-out;
+}
+main nav .bar ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  font-size: clamp(10px, 1.5vw, 15px);
+  transition: all 0.3s ease;
+}
+main nav .bar ul li a:hover {
+  color: black;
+}
+main nav .bar ul li:hover {
+  cursor: pointer;
+}
+main nav .bar .notification {
+  height: 100%;
+  width: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main nav .bar .notification i {
+  font-size: 25px;
+  color: #fff;
+}
+main nav .bar .notification:hover {
+  cursor: pointer;
+  transform: scale(1.2);
+}
+main nav .bar .profile {
+  height: 100%;
+  width: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main nav .bar .profile img {
+  height: 50px;
+  width: 50px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 50%;
+}
+main nav .bar .sidebar {
+  justify-content: center;
+  align-items: center;
+  display: none;
+}
+main nav .bar .sidebar i {
+  font-size: 2rem;
+  color: #fff;
+}
+main nav .bar .sidebar:hover {
+  cursor: pointer;
+  transform: scale(1.2);
+}
+
+@media (max-width: 600px) {
+  main nav .bar ul {
+    display: none;
+  }
+  main nav .bar .sidebar {
+    display: flex;
+  }
+}/*# sourceMappingURL=style.css.map */
